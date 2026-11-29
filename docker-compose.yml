@@ -1,0 +1,10 @@
+services:
+  namesleuth-api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      NAMESLEUTH_API_HOST: "0.0.0.0"
+      NAMESLEUTH_API_PORT: "8000"
+      NAMESLEUTH_API_TOKEN: "${NAMESLEUTH_API_TOKEN:?Set NAMESLEUTH_API_TOKEN before starting}"
+    restart: unless-stopped

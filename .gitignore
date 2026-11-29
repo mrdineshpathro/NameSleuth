@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+username_check_*.json
+username_checks.json
+.namesleuth-cache*
+*.egg-info/
+build/
+dist/
