@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "namesleuth"
+version = "3.11.0"
+description = "Asynchronous best-effort public profile URL checker"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["aiohttp>=3.9,<4"]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110,<1", "uvicorn>=0.29,<1"]
+
+[project.scripts]
+namesleuth = "namesleuth:main"
+namesleuth-api = "namesleuth_api:main"
+
+[tool.setuptools]
+py-modules = ["namesleuth", "namesleuth_api"]
